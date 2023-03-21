@@ -1,4 +1,3 @@
-![a blue body shrinking away from a bright green skin, painted in angry brushstrokes](https://live.staticflickr.com/65535/52750798416_6d8ae88a10_c_d.jpg)
 
 # Welcome to the Basement
 
@@ -11,6 +10,7 @@ But worry not, I know you came here for **the Folder-Sorter**
 
 > So why waste any more time struggling with disorganized folders? Try the Folder Sorter today and take control of your digital life once and for all!
 
+![a blue body shrinking away from a bright green skin, painted in angry brushstrokes](https://live.staticflickr.com/65535/52750798416_6d8ae88a10_c_d.jpg)
 
 `-`
 `.-`
@@ -44,4 +44,4 @@ But worry not, I know you came here for **the Folder-Sorter**
 `-.--`
 `---`
 `..-`
-`Don't lie to me, I know they commit some sins here.` [Take me "there"](https://github.com/micahchoo/Downloads-Folder-Sorter/commits/main/Sort%20Files%20in%20Folders.py)
+`Don't lie to me, I know they commit some sins here.` [Take me "there"](https://via.hypothes.is/https://github.com/micahchoo/Downloads-Folder-Sorter/commits/main/Sort%20Files%20in%20Folders.py)
