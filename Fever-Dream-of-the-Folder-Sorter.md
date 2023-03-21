@@ -14,6 +14,7 @@ So why waste any more time struggling with disorganized folders? Try the Folder 
 [Download Now](https://github.com/micahchoo/Downloads-Folder-Sorter)
 
 
+double double click on the space next to the image 
 ![ body shriveling from a fluorescent ball of fire. angry brush strokes](https://live.staticflickr.com/65535/52750798416_6d8ae88a10_c_d.jpg)
 `-`
 `.-`
@@ -47,10 +48,9 @@ So why waste any more time struggling with disorganized folders? Try the Folder 
 `-.--`
 `---`
 `..-`
-Don't lie to me, I know they commit some sins here. 
 
 
 
-
+This isn't what I came to see
 
 [Take me "there"](https://via.hypothes.is/https://github.com/micahchoo/Downloads-Folder-Sorter/commits/main/Sort%20Files%20in%20Folders.py)
