@@ -1,0 +1,1 @@
+<sub>“All Investments Are Subjected To Market Risks. Read all offer related documents carefully before investing.”</sub>
